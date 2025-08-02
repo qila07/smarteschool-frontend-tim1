@@ -1,4 +1,5 @@
 module.exports = {
-  /* config options here */
-  swcMinify: true,
-}
+  images: {
+    domains: ['localhost'], // atau domain backend production kamu
+  },
+};
